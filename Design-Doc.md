@@ -99,6 +99,7 @@ The following tools must be downloaded and installed to operate the entire pipel
 * Output: plot of enriched pathways, similar to Figure 1f in the reference paper
 5. Subset cells to those with astrocyte markers, perform steps 2-4 again
 
+![scRNA analysis flowchart-2](https://github.com/user-attachments/assets/49613a04-b9c6-4a4c-97fb-ac970d8d3c5c)
 
 
 
