@@ -2,7 +2,6 @@
 ***
 
 
-
 ## **Overview**
 Multiple sclerosis is a chronic inflammatory disease of the central nervous system (CNS). Understanding the pathomechanisms of MS and other neurological disorders is complicated given the dynamic interplay between the many cell types of the CNS and the immune system. Astrocytes in particular are thought to contribute to the pathogenesis of MS, but little is known about their role in progression of disease. Astrocytes are the most abundant cells in the brain and under normal conditions, they are necessary to maintain homeostasis of the neurons. Tools such as Single-Cell RNA-seq allow an interrogation of the various cell populations and their complex interplay, particularly, understanding the heterogeneity within astrocytes themselves. The authors of “MAFG-driven astrocytes promote CNS inflammation” utilizes scRNAseq to better understand the role of astrocytes in MS using mice induced with autoimmune encephalomyelitis as a model. 
 
